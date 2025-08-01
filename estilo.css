@@ -1,0 +1,16 @@
+img{
+    display: block;
+    margin-inline: auto;
+    width: 200px;
+    height: auto;
+}
+h1#principal{
+    text-align: center;
+}
+p#eu{
+    text-align: center;
+    
+}
+body{
+    background-color: rgb(241, 215, 184);
+}
